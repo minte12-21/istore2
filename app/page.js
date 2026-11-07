@@ -1,9 +1,9 @@
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Stats from '@/components/Stats';
-import Progress from '@/components/Progress';
 import JoinCta from '@/components/JoinCta';
-import Features from '@/components/Features';
+import WhyChoose from '@/components/WhyChoose';
+import Progress from '@/components/Progress';
 import BottomNav from '@/components/BottomNav';
 
 export default function Home() {
@@ -13,10 +13,8 @@ export default function Home() {
       <Hero />
       <Stats />
       <JoinCta />
-      <Features />
-      <div style={{ paddingTop: 14 }}>
-        <Progress />
-      </div>
+      <WhyChoose />
+      <Progress />
       <BottomNav />
     </main>
   );

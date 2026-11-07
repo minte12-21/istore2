@@ -9,7 +9,7 @@ const P = { percent: 40, paid: '2,160,000', remaining: '3,240,000' };
 export default function Progress() {
   const { t } = useApp();
   return (
-    <section className="card prog">
+    <section className="prog">
       <div className="bar-wrap">
         <div className="bar"><div className="bar-fill" style={{ width: `${P.percent}%` }}><span className="bar-tip">{P.percent}%</span></div></div>
       </div>

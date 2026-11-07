@@ -1,5 +1,5 @@
 'use client';
-import { Car, ArrowRight } from 'lucide-react';
+import { Gem, ChevronRight } from 'lucide-react';
 import { useApp } from './Providers';
 import './Hero.css';
 
@@ -8,13 +8,19 @@ export default function Hero() {
   return (
     <section className="hero" id="home">
       <div className="banner">
-        <img src="/images/hero-car.webp" alt="Suzuki Dzire" className="banner-img" width="1672" height="941" />
+        <img src="/images/hero-car.png" alt="Suzuki Dzire" className="banner-img" />
         <div className="banner-text">
-          <span className="banner-tag"><Car /> {t('tag')}</span>
-          <h1>{t('t1')}<br />{t('t2')} <em>{t('t3')}</em></h1>
+          <span className="banner-tag"><Gem /> {t('tag')}</span>
+          <h1>
+            <span className="l1">{t('t1')}</span>
+            <span className="l2">{t('t2')}</span>
+            <span className="l3">{t('t3')}<em>{t('t4')}</em></span>
+          </h1>
+          <span className="banner-by">{t('by')}</span>
           <p>{t('sub')}</p>
-          <a href="#join" className="banner-btn">{t('joinNow')} <ArrowRight /></a>
+          <a href="#join" className="banner-btn">{t('joinNow')} <ChevronRight /></a>
         </div>
+        <div className="banner-dots"><i className="on" /><i /><i /></div>
       </div>
     </section>
   );

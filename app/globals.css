@@ -1,7 +1,9 @@
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;padding:0}
-body{background:#031c10;color:#fff;font-family:Inter,'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:#eef4f0;color:#10281b;font-family:Inter,'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit}
-body{background:#020f08}
-.app{position:relative;max-width:480px;margin:0 auto;min-height:100vh;padding-bottom:110px;background:linear-gradient(180deg,#05301b 0%,#031c10 55%);box-shadow:0 0 60px rgba(0,0,0,.6)}
+
+.app{position:relative;z-index:0;max-width:480px;margin:0 auto;min-height:100vh;padding-bottom:120px;overflow:hidden;background:linear-gradient(180deg,#f4f9f6 0%,#ffffff 45%);box-shadow:0 0 40px rgba(0,0,0,.1)}
+/* green corner glow */
+.app::before{content:'';position:absolute;z-index:-1;right:-120px;bottom:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(74,222,128,.55) 0%,rgba(74,222,128,0) 70%)}

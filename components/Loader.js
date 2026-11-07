@@ -15,7 +15,7 @@ export default function Loader() {
   return (
     <div className={`ld ${hide ? 'ld-hide' : ''}`} role="status" aria-label="Loading">
       <div className="ld-ring"><Car className="ld-car" size={34} strokeWidth={1.8} /></div>
-      <p className="ld-text">I Store<span>.</span><span>.</span><span>.</span></p>
+      <p className="ld-text">I Store <small>by Dev Equb</small></p>
     </div>
   );
 }

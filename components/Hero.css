@@ -1,11 +1,19 @@
-.hero{padding:14px 16px 0}
-.banner{position:relative;container-type:inline-size;border-radius:22px;overflow:hidden;border:1px solid rgba(245,195,59,.4);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.hero{padding:6px 16px 0}
+.banner{position:relative;container-type:inline-size;border-radius:24px;overflow:hidden;box-shadow:0 12px 30px rgba(15,80,45,.25)}
 .banner-img{display:block;width:100%;height:auto}
-.banner-text{position:absolute;left:5cqw;top:0;bottom:0;width:58%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1.8cqw}
-.banner-tag{display:inline-flex;align-items:center;gap:1.2cqw;padding:1.1cqw 2.4cqw;border-radius:9999px;border:1px solid #f5c33b;background:rgba(3,28,16,.55);color:#f5c33b;font-weight:700;font-size:2.7cqw}
-.banner-tag svg{width:3.4cqw;height:3.4cqw}
-.banner-text h1{margin:0;font-size:6.2cqw;line-height:1.1;font-weight:800;text-shadow:0 2px 10px rgba(0,0,0,.5)}
-.banner-text em{font-style:normal;font-family:Georgia,'Times New Roman',serif;color:#f5c33b}
-.banner-text p{margin:0;font-size:3.2cqw;color:rgba(255,255,255,.92)}
-.banner-btn{display:inline-flex;align-items:center;gap:1.4cqw;padding:2cqw 4.4cqw;border-radius:9999px;background:linear-gradient(180deg,#ffe28a,#f5c33b);color:#2b1d00;font-weight:800;font-size:3.4cqw;box-shadow:0 4px 14px rgba(245,195,59,.35)}
-.banner-btn svg{width:3.8cqw;height:3.8cqw}
+.banner-text{position:absolute;left:5cqw;top:0;bottom:0;width:50%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1.4cqw}
+.banner-tag{display:inline-flex;align-items:center;gap:1.3cqw;padding:1cqw 2.4cqw;border-radius:9999px;border:1px solid #6ee06f;background:rgba(3,40,20,.6);color:#fff;font-weight:700;font-size:2.5cqw}
+.banner-tag svg{width:3.2cqw;height:3.2cqw;color:#7df06a}
+.banner h1{margin:0;font-weight:800;color:#fff;line-height:1.05}
+.banner h1 span{display:block}
+.banner .l1{font-size:6cqw}
+.banner .l2{font-size:7.4cqw;color:#7df03c}
+.banner .l3{font-size:4.2cqw;margin-top:.4cqw}
+.banner h1 em{font-style:normal;color:#fff}
+.banner-by{font-size:2.9cqw;font-weight:700;color:#7df03c}
+.banner-text p{margin:0;font-size:2.7cqw;color:rgba(255,255,255,.95)}
+.banner-btn{display:inline-flex;align-items:center;gap:1.4cqw;margin-top:.6cqw;padding:1.8cqw 3.8cqw;border-radius:9999px;background:#fff;color:#10281b;font-weight:800;font-size:3.2cqw;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.banner-btn svg{width:3.8cqw;height:3.8cqw;color:#16a34a}
+.banner-dots{position:absolute;left:5cqw;bottom:2.6cqw;display:flex;gap:1.2cqw}
+.banner-dots i{width:1.8cqw;height:1.8cqw;border-radius:9999px;background:rgba(255,255,255,.85)}
+.banner-dots i.on{width:4.4cqw;background:#7df03c}
