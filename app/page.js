@@ -7,11 +7,13 @@ import BottomNav from '@/components/BottomNav';
 export default function Home() {
   return (
     <main className="app">
-      <Header />
-      <Hero />
-      <Stats />
-      <JoinCta />
-      <BottomNav />
+      <div className="screen">
+        <Header />
+        <Hero />
+        <Stats />
+        <JoinCta />
+        <BottomNav />
+      </div>
     </main>
   );
 }

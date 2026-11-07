@@ -1,32 +1,32 @@
 *,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;padding:0;height:100%;overflow:hidden;overscroll-behavior:none}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{margin:0;padding:0;overflow:hidden;overscroll-behavior:none;background:#dfeae3}
+
+/* body is pinned to the visible screen, so iPhone Safari's address bar / toolbar can't push or crop it */
 body{
+  position:fixed;inset:0;width:100%;
   display:flex;justify-content:center;
-  height:100vh;height:100dvh;
-  background:#dfeae3;color:#10281b;
+  color:#10281b;
   font-family:Inter,'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;
   -webkit-font-smoothing:antialiased;
-  user-select:none;-webkit-user-select:none;
+  user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
 }
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;border:0;background:none;padding:0;color:inherit;cursor:pointer}
 img{-webkit-user-drag:none}
 
 /*
-  ONE FIXED SCREEN, NO SCROLL.
-  Width is limited so the content always fits the height (content needs ~1.9 x width in height).
-  Every size inside uses --px = 1 design pixel on a 390px wide phone, so it scales perfectly.
+  FILLS THE WHOLE SCREEN, NEVER SCROLLS.
+  .app   = full-screen background (fills the phone edge to edge)
+  .screen = the content, scaled by --px so it fits BOTH the width and the height.
+  1 --px = 1 design pixel of a 390 x 700 phone screen. The smaller of the width-fit and height-fit wins.
 */
 .app{
-  --px:calc(100cqw / 390);
+  --px:min(calc(100cqw / 390), calc((100cqh - env(safe-area-inset-top) - env(safe-area-inset-bottom)) / 700));
   position:relative;
   isolation:isolate;
-  container-type:inline-size;
-  width:min(100vw,480px);
-  width:min(100vw,calc(100dvh * .52),480px);
-  height:100%;
-  padding-top:env(safe-area-inset-top);
-  display:flex;flex-direction:column;justify-content:space-between;
+  container-type:size;
+  width:100%;max-width:480px;height:100%;
   overflow:hidden;
   background:linear-gradient(180deg,#f4f9f6 0%,#ffffff 55%);
   box-shadow:0 0 40px rgba(0,0,0,.12);
@@ -34,4 +34,10 @@ img{-webkit-user-drag:none}
 .app::before{
   content:'';position:absolute;z-index:-1;right:-120px;bottom:-120px;width:340px;height:340px;border-radius:50%;
   background:radial-gradient(circle,rgba(74,222,128,.45) 0%,rgba(74,222,128,0) 70%);
+}
+
+.screen{
+  width:calc(390*var(--px));height:100%;margin:0 auto;
+  padding-top:env(safe-area-inset-top);
+  display:flex;flex-direction:column;justify-content:space-between;
 }
