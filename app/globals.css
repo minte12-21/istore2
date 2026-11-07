@@ -1,0 +1,7 @@
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#031c10;color:#fff;font-family:Inter,'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+body{background:#020f08}
+.app{position:relative;max-width:480px;margin:0 auto;min-height:100vh;padding-bottom:110px;background:linear-gradient(180deg,#05301b 0%,#031c10 55%);box-shadow:0 0 60px rgba(0,0,0,.6)}

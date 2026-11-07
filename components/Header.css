@@ -1,0 +1,15 @@
+.hd{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:rgba(3,28,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(245,195,59,.18)}
+.hd-logo{display:flex;align-items:center;gap:8px;min-width:0}
+.hd-logo-ico{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:rgba(245,195,59,.12);border:1px solid rgba(245,195,59,.4);color:#f5c33b;flex-shrink:0}
+.hd-logo-t{display:flex;flex-direction:column;line-height:1.05}
+.hd-logo-t b{font-family:Georgia,'Times New Roman',serif;font-size:21px;font-weight:700}
+.hd-logo-t small{font-size:11px;font-weight:600}
+.hd-logo-t i{font-style:normal;color:#f5c33b}
+.hd-right{display:flex;align-items:center;gap:10px}
+.hd-lang{display:flex;padding:3px;border-radius:9999px;background:#0a2a1a;border:1px solid rgba(245,195,59,.35)}
+.hd-lang button{min-width:42px;padding:7px 10px;border:0;border-radius:9999px;background:transparent;color:#fff;font-size:13px;font-weight:700;cursor:pointer;transition:background .2s,color .2s}
+.hd-lang button.on{background:linear-gradient(180deg,#ffe28a,#f5c33b);color:#2b1d00}
+.hd-avatar{position:relative;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#12462b;border:2px solid #f5c33b;color:#f5c33b}
+.hd-ph{display:grid;place-items:center}
+.hd-img{position:absolute;inset:0;border-radius:50%;background:url(/images/profile.jpg) center/cover no-repeat}
+.hd-dot{position:absolute;right:-2px;bottom:-2px;width:11px;height:11px;border-radius:50%;background:#f5c33b;border:2px solid #031c10}
