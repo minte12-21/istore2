@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "description": "Save together, drive together. Join the Suzuki Dzire Equb.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "I Store Equb",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "istore2.vercel",
+  "start_url": "/",
+  "theme_color": "#f4f9f6"
+}
