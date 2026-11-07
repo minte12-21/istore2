@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
+    id: '/',
     name: 'I Store Equb',
     short_name: 'I Store',
     description: 'Drive your dream Suzuki Dzire through the Equb.',
