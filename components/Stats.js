@@ -1,5 +1,5 @@
 'use client';
-import { CalendarDays, Clock, Users, Trophy } from 'lucide-react';
+import { CalendarDays, Clock, Users, Trophy, ChevronRight } from 'lucide-react';
 import { useApp } from './Providers';
 import './Sections.css';
 
@@ -17,8 +17,11 @@ export default function Stats() {
       <div className="stats">
         {ITEMS.map(([Icon, a, b, c, bg]) => (
           <div className="stat" key={a}>
-            <span className="stat-tile" style={{ background: bg }}><Icon className="stat-ico" strokeWidth={1.8} style={{ color: c }} /></span>
+            <span className="stat-tile" style={{ background: bg }}>
+              <Icon className="stat-ico" strokeWidth={1.9} style={{ color: c }} />
+            </span>
             <div className="stat-txt"><small>{t(a)}</small><b>{t(b)}</b></div>
+            <ChevronRight className="stat-go" strokeWidth={2.2} />
           </div>
         ))}
       </div>

@@ -1,6 +1,11 @@
-.hero{padding:6px 16px 0}
-.banner{position:relative;container-type:inline-size;border-radius:24px;overflow:hidden;box-shadow:0 12px 30px rgba(15,80,45,.25)}
-.banner-img{display:block;width:100%;height:auto}
+.hero{padding:0 calc(14*var(--px));margin-top:calc(4*var(--px))}
+.banner{
+  position:relative;container-type:inline-size;
+  aspect-ratio:1.5;
+  border-radius:calc(22*var(--px));overflow:hidden;
+  box-shadow:0 12px 30px rgba(15,80,45,.25);
+}
+.banner-img{display:block;width:100%;height:100%;object-fit:cover}
 .banner-text{position:absolute;left:5cqw;top:0;bottom:0;width:50%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1.4cqw}
 .banner-tag{display:inline-flex;align-items:center;gap:1.3cqw;padding:1cqw 2.4cqw;border-radius:9999px;border:1px solid #6ee06f;background:rgba(3,40,20,.6);color:#fff;font-weight:700;font-size:2.5cqw}
 .banner-tag svg{width:3.2cqw;height:3.2cqw;color:#7df06a}

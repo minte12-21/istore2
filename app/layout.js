@@ -6,7 +6,15 @@ export const metadata = {
   title: 'I Store by Dev Equb – Suzuki Dzire Equb',
   description: 'Save together, drive together. Join the Suzuki Dzire Equb.',
 };
-export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#031c10' };
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
+  viewportFit: 'cover',
+  themeColor: '#f4f9f6',
+};
 
 export default function RootLayout({ children }) {
   return (

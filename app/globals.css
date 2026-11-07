@@ -1,9 +1,37 @@
-*,*::before,*::after{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{background:#eef4f0;color:#10281b;font-family:Inter,'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;height:100%;overflow:hidden;overscroll-behavior:none}
+body{
+  display:flex;justify-content:center;
+  height:100vh;height:100dvh;
+  background:#dfeae3;color:#10281b;
+  font-family:Inter,'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  user-select:none;-webkit-user-select:none;
+}
 a{color:inherit;text-decoration:none}
-button{font-family:inherit}
+button{font-family:inherit;border:0;background:none;padding:0;color:inherit;cursor:pointer}
+img{-webkit-user-drag:none}
 
-.app{position:relative;z-index:0;max-width:480px;margin:0 auto;min-height:100vh;padding-bottom:120px;overflow:hidden;background:linear-gradient(180deg,#f4f9f6 0%,#ffffff 45%);box-shadow:0 0 40px rgba(0,0,0,.1)}
-/* green corner glow */
-.app::before{content:'';position:absolute;z-index:-1;right:-120px;bottom:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(74,222,128,.55) 0%,rgba(74,222,128,0) 70%)}
+/*
+  ONE FIXED SCREEN, NO SCROLL.
+  Width is limited so the content always fits the height (content needs ~1.9 x width in height).
+  Every size inside uses --px = 1 design pixel on a 390px wide phone, so it scales perfectly.
+*/
+.app{
+  --px:calc(100cqw / 390);
+  position:relative;
+  container-type:inline-size;
+  width:min(100vw,480px);
+  width:min(100vw,calc(100dvh * .52),480px);
+  height:100%;
+  padding-top:env(safe-area-inset-top);
+  display:flex;flex-direction:column;justify-content:space-between;
+  overflow:hidden;
+  background:linear-gradient(180deg,#f4f9f6 0%,#ffffff 55%);
+  box-shadow:0 0 40px rgba(0,0,0,.12);
+}
+.app::before{
+  content:'';position:absolute;z-index:0;right:-120px;bottom:-120px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(74,222,128,.45) 0%,rgba(74,222,128,0) 70%);
+}
+.app>*{position:relative;z-index:1}

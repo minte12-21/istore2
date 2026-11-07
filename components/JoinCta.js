@@ -8,14 +8,14 @@ export default function JoinCta() {
   return (
     <section className="cta" id="join">
       <a href="#join" className="cta-btn">
-        <Users size={26} />
+        <Users className="cta-users" strokeWidth={1.8} />
         <span>{t('joinEqub')}</span>
-        <i className="cta-go"><ArrowRight size={22} /></i>
+        <i className="cta-go"><ArrowRight strokeWidth={2.4} /></i>
       </a>
       <div className="trust">
-        <span><ShieldCheck size={22} /> {t('safe')}</span>
-        <span><Handshake size={22} /> {t('transparent')}</span>
-        <span><ShieldCheck size={22} /> {t('trusted')}</span>
+        <span><ShieldCheck strokeWidth={1.9} /><em>{t('safe')}</em></span>
+        <span><Handshake strokeWidth={1.9} /><em>{t('transparent')}</em></span>
+        <span><ShieldCheck strokeWidth={1.9} /><em>{t('trusted')}</em></span>
       </div>
     </section>
   );
