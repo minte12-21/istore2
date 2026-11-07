@@ -5,14 +5,15 @@
 }
 .bn-wave{
   position:absolute;left:0;right:0;bottom:0;width:100%;
-  height:calc(110*var(--px));pointer-events:none;
+  height:calc(128*var(--px));pointer-events:none;
+  filter:drop-shadow(0 -4px 10px rgba(34,197,94,.18));
 }
 .bn{
   position:relative;
   display:grid;grid-template-columns:repeat(5,1fr);
   height:calc(68*var(--px));padding:0 calc(4*var(--px));
   border-radius:calc(30*var(--px));background:#fff;
-  box-shadow:0 10px 30px rgba(15,60,35,.2);
+  box-shadow:0 10px 30px rgba(15,60,35,.22);
 }
 .bn button{
   position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;

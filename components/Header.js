@@ -15,12 +15,22 @@ export default function Header() {
     <header className="hd">
       <a href="#home" className="hd-logo" aria-label="I Store Equb">
         {!logoErr ? (
-          <img
-            src="/images/logo.png"
-            alt="I Store by Dev Equb"
-            className="hd-logo-img"
-            onError={() => setLogoErr(true)}
-          />
+          <>
+            {/* 1) icon  |  2) divider line  |  3) text logo */}
+            <img
+              src="/images/log.png"
+              alt=""
+              className="hd-mark"
+              onError={() => setLogoErr(true)}
+            />
+            <span className="hd-div" />
+            <img
+              src="/images/logo-te.png"
+              alt="I Store by Dev Equb"
+              className="hd-word"
+              onError={() => setLogoErr(true)}
+            />
+          </>
         ) : (
           <span className="hd-fallback">
             IStore <small>E Q U B</small>
@@ -30,7 +40,7 @@ export default function Header() {
 
       <div className="hd-right">
         <button className="hd-lang" type="button" onClick={toggleLang} aria-label="Change language">
-          <Languages size={20} strokeWidth={2} />
+          <Languages size={19} strokeWidth={2} />
           <span>{t('langOther')}</span>
           <ChevronDown size={14} strokeWidth={2.6} />
         </button>

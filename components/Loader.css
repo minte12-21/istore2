@@ -1,7 +1,47 @@
-.ld{position:fixed;inset:0;z-index:9999;display:grid;place-content:center;justify-items:center;gap:18px;background:radial-gradient(circle at 50% 40%,#0b3d24 0%,#031c10 70%);transition:opacity .4s ease,visibility .4s}
+/* Splash screen: same light-green look as the app (logo + progress bar + green waves) */
+.ld{
+  position:fixed;inset:0;z-index:9999;overflow:hidden;
+  display:grid;place-items:center;
+  background:linear-gradient(180deg,#f4f9f6 0%,#ffffff 60%);
+  transition:opacity .45s ease,visibility .45s;
+}
+.ld::before{
+  content:'';position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(74,222,128,.4) 0%,rgba(74,222,128,0) 70%);
+}
 .ld-hide{opacity:0;visibility:hidden}
-.ld-ring{width:92px;height:92px;display:grid;place-items:center;border-radius:50%;border:4px solid rgba(245,195,59,.15);border-top-color:#f5c33b;border-right-color:#ffe28a;animation:ldspin .9s linear infinite}
-.ld-car{color:#f5c33b;animation:ldspin .9s linear infinite reverse}
-.ld-text{margin:0;text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;letter-spacing:.12em;color:#f5c33b}
-.ld-text small{display:block;margin-top:6px;font-size:12px;font-weight:600;letter-spacing:.2em;opacity:.8}
+
+.ld-center{position:relative;display:flex;flex-direction:column;align-items:center;gap:22px;margin-top:-6vh}
+
+/* spinning ring around the icon */
+.ld-ring{
+  position:relative;display:grid;place-items:center;
+  width:128px;height:128px;border-radius:50%;
+  border:4px solid rgba(34,197,94,.15);
+  border-top-color:#27cb0d;border-right-color:#16a90a;
+  animation:ldspin 1.1s linear infinite;
+}
+.ld-mark,.ld-fallback{animation:ldspin 1.1s linear infinite reverse}   /* keeps the icon upright */
+.ld-mark{width:84px;height:84px;object-fit:contain;mix-blend-mode:multiply}
+.ld-fallback{font-size:34px;font-weight:900;color:#16a34a}
+
+.ld-word{display:block;height:54px;width:auto;max-width:78vw;object-fit:contain;mix-blend-mode:multiply}
+.ld-text{margin:0;text-align:center;font-size:26px;font-weight:900;color:#16a34a}
+.ld-text small{display:block;font-size:11px;letter-spacing:4px}
+
+/* progress bar uses the same greens as the Join button */
+.ld-bar{width:150px;height:6px;border-radius:9999px;background:#dcefe3;overflow:hidden}
+.ld-bar i{
+  display:block;height:100%;width:100%;border-radius:inherit;
+  background:linear-gradient(90deg,#38e00c,#16a90a,#088a07);
+  transform-origin:left;transform:scaleX(0);
+  animation:ldfill 1.3s cubic-bezier(.3,.7,.3,1) forwards;
+}
+
+.ld-wave{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(90px,16vh,150px);pointer-events:none}
+
 @keyframes ldspin{to{transform:rotate(360deg)}}
+@keyframes ldfill{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){
+  .ld-ring,.ld-mark,.ld-fallback{animation:none}
+}

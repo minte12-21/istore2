@@ -18,15 +18,26 @@ export default function BottomNav() {
 
   return (
     <div className="bn-wrap">
-      <svg className="bn-wave" viewBox="0 0 390 120" preserveAspectRatio="none" aria-hidden="true">
+      {/* layered green hills behind the nav */}
+      <svg className="bn-wave" viewBox="0 0 390 128" preserveAspectRatio="none" aria-hidden="true">
         <defs>
-          <linearGradient id="bnw" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#7fe3a0" stopOpacity=".75" />
-            <stop offset="1" stopColor="#c9f4d6" stopOpacity=".9" />
+          <linearGradient id="bnw1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#4fdc82" stopOpacity=".85" />
+            <stop offset="1" stopColor="#c4f5d4" stopOpacity=".9" />
+          </linearGradient>
+          <linearGradient id="bnw2" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stopColor="#22c55e" stopOpacity=".95" />
+            <stop offset=".55" stopColor="#5fe28e" stopOpacity=".9" />
+            <stop offset="1" stopColor="#2fd15f" stopOpacity=".95" />
+          </linearGradient>
+          <linearGradient id="bnw3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f3fff7" stopOpacity=".9" />
+            <stop offset="1" stopColor="#d6f8e2" stopOpacity=".95" />
           </linearGradient>
         </defs>
-        <path d="M0 38 C60 8 125 20 200 40 S335 58 390 18 L390 120 L0 120 Z" fill="#a6ecbd" fillOpacity=".45" />
-        <path d="M0 64 C70 40 150 50 215 64 S335 80 390 50 L390 120 L0 120 Z" fill="url(#bnw)" />
+        <path d="M0 36 C55 6 120 14 190 34 S330 54 390 10 L390 128 L0 128 Z" fill="url(#bnw1)" />
+        <path d="M0 62 C65 34 140 44 205 60 S335 80 390 44 L390 128 L0 128 Z" fill="url(#bnw2)" />
+        <path d="M0 90 C80 70 160 78 230 88 S350 100 390 80 L390 128 L0 128 Z" fill="url(#bnw3)" />
       </svg>
 
       <nav className="bn" aria-label="Main">
